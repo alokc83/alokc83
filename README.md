@@ -109,21 +109,19 @@ Latest from [YouTube @worthknowingtv](https://www.youtube.com/@worthknowingtv) â
 <td><a href="https://www.youtube.com/watch?v=fY4DOY-8Ia4">Garmin Cirqa First Look: Fitness Tracking Without a Subscription</a><br/>Sep 8, 2026</td></tr></table>
 <table><tr><td><a href="https://www.youtube.com/watch?v=hNPK3ctcNTE"><img width="180px" src="https://i.ytimg.com/vi/hNPK3ctcNTE/mqdefault.jpg" alt="How to use code review graph: Episode 4:  Use Blast Radius"/></a></td>
 <td><a href="https://www.youtube.com/watch?v=hNPK3ctcNTE">How to use code review graph: Episode 4:  Use Blast Radius</a><br/>Jun 23, 2026</td></tr></table>
-<table><tr><td><a href="https://www.youtube.com/watch?v=oLoSp1upa34"><img width="180px" src="https://i.ytimg.com/vi/oLoSp1upa34/mqdefault.jpg" alt="How to use Code Review Graph EP3: Stop Asking AI for Shallow Code Reviews"/></a></td>
-<td><a href="https://www.youtube.com/watch?v=oLoSp1upa34">How to use Code Review Graph EP3: Stop Asking AI for Shallow Code Reviews</a><br/>Jun 15, 2026</td></tr></table>
 <!-- YOUTUBE-LONG:END -->
 
 #### Shorts
 
 <!-- YOUTUBE-SHORTS:START -->
+<table><tr><td><a href="https://www.youtube.com/shorts/TVdjXZeXLaM"><img width="140px" src="https://i.ytimg.com/vi/TVdjXZeXLaM/mqdefault.jpg" alt="If AI Writes the Code, Who Designs the House? | Planet AI E4 #Shorts"/></a></td>
+<td><a href="https://www.youtube.com/shorts/TVdjXZeXLaM">If AI Writes the Code, Who Designs the House? | Planet AI E4 #Shorts</a><br/>Nov 22, 2026</td></tr></table>
 <table><tr><td><a href="https://www.youtube.com/shorts/bFSNIQlgLNU"><img width="140px" src="https://i.ytimg.com/vi/bFSNIQlgLNU/mqdefault.jpg" alt="Does Your Team Have a Second Brain? | Planet AI E3 #Shorts"/></a></td>
 <td><a href="https://www.youtube.com/shorts/bFSNIQlgLNU">Does Your Team Have a Second Brain? | Planet AI E3 #Shorts</a><br/>Nov 14, 2026</td></tr></table>
 <table><tr><td><a href="https://www.youtube.com/shorts/mhh3CO7nBlg"><img width="140px" src="https://i.ytimg.com/vi/mhh3CO7nBlg/mqdefault.jpg" alt="Does Your AI Know Why? | Planet AI E2 #Shorts"/></a></td>
 <td><a href="https://www.youtube.com/shorts/mhh3CO7nBlg">Does Your AI Know Why? | Planet AI E2 #Shorts</a><br/>Nov 7, 2026</td></tr></table>
 <table><tr><td><a href="https://www.youtube.com/shorts/XC_JXnGRs04"><img width="140px" src="https://i.ytimg.com/vi/XC_JXnGRs04/mqdefault.jpg" alt="Is AI Making Us Better, or Just Faster? | Planet AI #Shorts"/></a></td>
 <td><a href="https://www.youtube.com/shorts/XC_JXnGRs04">Is AI Making Us Better, or Just Faster? | Planet AI #Shorts</a><br/>Nov 7, 2026</td></tr></table>
-<table><tr><td><a href="https://www.youtube.com/shorts/tK5UAvWCd18"><img width="140px" src="https://i.ytimg.com/vi/tK5UAvWCd18/mqdefault.jpg" alt="US Govt stake in AI? #ai #ainews"/></a></td>
-<td><a href="https://www.youtube.com/shorts/tK5UAvWCd18">US Govt stake in AI? #ai #ainews</a><br/>Jul 16, 2026</td></tr></table>
 <!-- YOUTUBE-SHORTS:END -->
 
 ---
