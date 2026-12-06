@@ -114,14 +114,14 @@ Latest from [YouTube @worthknowingtv](https://www.youtube.com/@worthknowingtv) â
 #### Shorts
 
 <!-- YOUTUBE-SHORTS:START -->
+<table><tr><td><a href="https://www.youtube.com/shorts/t5U0avQv9sU"><img width="140px" src="https://i.ytimg.com/vi/t5U0avQv9sU/mqdefault.jpg" alt="Faster Code, Slower Delivery? | Planet AI E6 #Shorts"/></a></td>
+<td><a href="https://www.youtube.com/shorts/t5U0avQv9sU">Faster Code, Slower Delivery? | Planet AI E6 #Shorts</a><br/>Dec 5, 2026</td></tr></table>
 <table><tr><td><a href="https://www.youtube.com/shorts/TVdjXZeXLaM"><img width="140px" src="https://i.ytimg.com/vi/TVdjXZeXLaM/mqdefault.jpg" alt="If AI Writes the Code, Who Designs the House? | Planet AI E4 #Shorts"/></a></td>
 <td><a href="https://www.youtube.com/shorts/TVdjXZeXLaM">If AI Writes the Code, Who Designs the House? | Planet AI E4 #Shorts</a><br/>Nov 22, 2026</td></tr></table>
 <table><tr><td><a href="https://www.youtube.com/shorts/bFSNIQlgLNU"><img width="140px" src="https://i.ytimg.com/vi/bFSNIQlgLNU/mqdefault.jpg" alt="Does Your Team Have a Second Brain? | Planet AI E3 #Shorts"/></a></td>
 <td><a href="https://www.youtube.com/shorts/bFSNIQlgLNU">Does Your Team Have a Second Brain? | Planet AI E3 #Shorts</a><br/>Nov 14, 2026</td></tr></table>
 <table><tr><td><a href="https://www.youtube.com/shorts/mhh3CO7nBlg"><img width="140px" src="https://i.ytimg.com/vi/mhh3CO7nBlg/mqdefault.jpg" alt="Does Your AI Know Why? | Planet AI E2 #Shorts"/></a></td>
 <td><a href="https://www.youtube.com/shorts/mhh3CO7nBlg">Does Your AI Know Why? | Planet AI E2 #Shorts</a><br/>Nov 7, 2026</td></tr></table>
-<table><tr><td><a href="https://www.youtube.com/shorts/XC_JXnGRs04"><img width="140px" src="https://i.ytimg.com/vi/XC_JXnGRs04/mqdefault.jpg" alt="Is AI Making Us Better, or Just Faster? | Planet AI #Shorts"/></a></td>
-<td><a href="https://www.youtube.com/shorts/XC_JXnGRs04">Is AI Making Us Better, or Just Faster? | Planet AI #Shorts</a><br/>Nov 7, 2026</td></tr></table>
 <!-- YOUTUBE-SHORTS:END -->
 
 ---
