@@ -107,21 +107,19 @@ Latest from [YouTube @worthknowingtv](https://www.youtube.com/@worthknowingtv) â
 <td><a href="https://www.youtube.com/watch?v=_uJtvqF20Mo">I Backed Pebble in 2012. Now Iâ€™m Unboxing Pebble Time 2</a><br/>Sep 14, 2026</td></tr></table>
 <table><tr><td><a href="https://www.youtube.com/watch?v=fY4DOY-8Ia4"><img width="180px" src="https://i.ytimg.com/vi/fY4DOY-8Ia4/mqdefault.jpg" alt="Garmin Cirqa First Look: Fitness Tracking Without a Subscription"/></a></td>
 <td><a href="https://www.youtube.com/watch?v=fY4DOY-8Ia4">Garmin Cirqa First Look: Fitness Tracking Without a Subscription</a><br/>Sep 8, 2026</td></tr></table>
-<table><tr><td><a href="https://www.youtube.com/watch?v=hNPK3ctcNTE"><img width="180px" src="https://i.ytimg.com/vi/hNPK3ctcNTE/mqdefault.jpg" alt="How to use code review graph: Episode 4:  Use Blast Radius"/></a></td>
-<td><a href="https://www.youtube.com/watch?v=hNPK3ctcNTE">How to use code review graph: Episode 4:  Use Blast Radius</a><br/>Jun 23, 2026</td></tr></table>
 <!-- YOUTUBE-LONG:END -->
 
 #### Shorts
 
 <!-- YOUTUBE-SHORTS:START -->
+<table><tr><td><a href="https://www.youtube.com/shorts/-HMI1pHNW4Q"><img width="140px" src="https://i.ytimg.com/vi/-HMI1pHNW4Q/mqdefault.jpg" alt="Would You Merge Your Agent's Code? | Planet AI E7 #Shorts"/></a></td>
+<td><a href="https://www.youtube.com/shorts/-HMI1pHNW4Q">Would You Merge Your Agent's Code? | Planet AI E7 #Shorts</a><br/>Dec 12, 2026</td></tr></table>
 <table><tr><td><a href="https://www.youtube.com/shorts/t5U0avQv9sU"><img width="140px" src="https://i.ytimg.com/vi/t5U0avQv9sU/mqdefault.jpg" alt="Faster Code, Slower Delivery? | Planet AI E6 #Shorts"/></a></td>
 <td><a href="https://www.youtube.com/shorts/t5U0avQv9sU">Faster Code, Slower Delivery? | Planet AI E6 #Shorts</a><br/>Dec 5, 2026</td></tr></table>
 <table><tr><td><a href="https://www.youtube.com/shorts/TVdjXZeXLaM"><img width="140px" src="https://i.ytimg.com/vi/TVdjXZeXLaM/mqdefault.jpg" alt="If AI Writes the Code, Who Designs the House? | Planet AI E4 #Shorts"/></a></td>
 <td><a href="https://www.youtube.com/shorts/TVdjXZeXLaM">If AI Writes the Code, Who Designs the House? | Planet AI E4 #Shorts</a><br/>Nov 22, 2026</td></tr></table>
 <table><tr><td><a href="https://www.youtube.com/shorts/bFSNIQlgLNU"><img width="140px" src="https://i.ytimg.com/vi/bFSNIQlgLNU/mqdefault.jpg" alt="Does Your Team Have a Second Brain? | Planet AI E3 #Shorts"/></a></td>
 <td><a href="https://www.youtube.com/shorts/bFSNIQlgLNU">Does Your Team Have a Second Brain? | Planet AI E3 #Shorts</a><br/>Nov 14, 2026</td></tr></table>
-<table><tr><td><a href="https://www.youtube.com/shorts/mhh3CO7nBlg"><img width="140px" src="https://i.ytimg.com/vi/mhh3CO7nBlg/mqdefault.jpg" alt="Does Your AI Know Why? | Planet AI E2 #Shorts"/></a></td>
-<td><a href="https://www.youtube.com/shorts/mhh3CO7nBlg">Does Your AI Know Why? | Planet AI E2 #Shorts</a><br/>Nov 7, 2026</td></tr></table>
 <!-- YOUTUBE-SHORTS:END -->
 
 ---
