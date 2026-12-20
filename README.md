@@ -112,14 +112,14 @@ Latest from [YouTube @worthknowingtv](https://www.youtube.com/@worthknowingtv) â
 #### Shorts
 
 <!-- YOUTUBE-SHORTS:START -->
+<table><tr><td><a href="https://www.youtube.com/shorts/6wnq6UHkaEk"><img width="140px" src="https://i.ytimg.com/vi/6wnq6UHkaEk/mqdefault.jpg" alt="Did Your Meeting Actually Decide Anything? | Planet AI E8 #Shorts"/></a></td>
+<td><a href="https://www.youtube.com/shorts/6wnq6UHkaEk">Did Your Meeting Actually Decide Anything? | Planet AI E8 #Shorts</a><br/>Dec 19, 2026</td></tr></table>
 <table><tr><td><a href="https://www.youtube.com/shorts/-HMI1pHNW4Q"><img width="140px" src="https://i.ytimg.com/vi/-HMI1pHNW4Q/mqdefault.jpg" alt="Would You Merge Your Agent's Code? | Planet AI E7 #Shorts"/></a></td>
 <td><a href="https://www.youtube.com/shorts/-HMI1pHNW4Q">Would You Merge Your Agent's Code? | Planet AI E7 #Shorts</a><br/>Dec 12, 2026</td></tr></table>
 <table><tr><td><a href="https://www.youtube.com/shorts/t5U0avQv9sU"><img width="140px" src="https://i.ytimg.com/vi/t5U0avQv9sU/mqdefault.jpg" alt="Faster Code, Slower Delivery? | Planet AI E6 #Shorts"/></a></td>
 <td><a href="https://www.youtube.com/shorts/t5U0avQv9sU">Faster Code, Slower Delivery? | Planet AI E6 #Shorts</a><br/>Dec 5, 2026</td></tr></table>
 <table><tr><td><a href="https://www.youtube.com/shorts/TVdjXZeXLaM"><img width="140px" src="https://i.ytimg.com/vi/TVdjXZeXLaM/mqdefault.jpg" alt="If AI Writes the Code, Who Designs the House? | Planet AI E4 #Shorts"/></a></td>
 <td><a href="https://www.youtube.com/shorts/TVdjXZeXLaM">If AI Writes the Code, Who Designs the House? | Planet AI E4 #Shorts</a><br/>Nov 22, 2026</td></tr></table>
-<table><tr><td><a href="https://www.youtube.com/shorts/bFSNIQlgLNU"><img width="140px" src="https://i.ytimg.com/vi/bFSNIQlgLNU/mqdefault.jpg" alt="Does Your Team Have a Second Brain? | Planet AI E3 #Shorts"/></a></td>
-<td><a href="https://www.youtube.com/shorts/bFSNIQlgLNU">Does Your Team Have a Second Brain? | Planet AI E3 #Shorts</a><br/>Nov 14, 2026</td></tr></table>
 <!-- YOUTUBE-SHORTS:END -->
 
 ---
